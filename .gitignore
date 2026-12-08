@@ -1,0 +1,6 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+.playwright-mcp/
+_mermaid_test.html

@@ -1,0 +1,7 @@
+ETL ejecutado: 2026-12-08 16:43:50
+Registros leídos: 54 | registros cargados: 54
+Espacios sobrantes corregidos en 'direccion': 2 registro(s)
+Nombre corregido (id 50): 'El Atenero' -> 'El Ateneo'
+Paradas con el mismo orden diferenciadas como variante principal/alternativa: 2
+Barrios normalizados al catálogo oficial (5 registros): 'San Nicolas' -> 'San Nicolás'
+Atractivos imputados desde el nombre de la parada (ids 30, 34, 37, 47)
